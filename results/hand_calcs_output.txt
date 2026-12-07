@@ -1,0 +1,22 @@
+=== Section properties (chord 0.5 m) ===
+area A            : 205.58 cm^2
+centroid (x, y)   : 210.2 mm, 7.81 mm
+I flapwise (Ixx)  : 436.6 cm^4
+I chordwise (Iyy) : 28400 cm^4
+J (thin-section)  : 1684.0 cm^4
+wing mass         : 56.9 kg
+
+=== Static, cantilever with uniform load w = p x c ===
+w = 2500 N/m, total 2500 N, root moment 1250 N m
+tip deflection wL^4/(8EI)           : 1.008 mm
+spanwise bending stress at x = 150 mm (x/c = 0.3), sigma = M y / I:
+  z = 0.25 m: top +5.088 MPa, bottom -4.576 MPa
+  z = 0.50 m: top +2.261 MPa, bottom -2.034 MPa
+  z = 0.75 m: top +0.565 MPa, bottom -0.508 MPa
+nominal root stress (top)             : 9.04 MPa
+
+=== Natural frequencies, cantilever beam ===
+1st flapwise bending : 41.3 Hz
+2nd flapwise bending : 258.7 Hz
+1st chordwise bending: 333 Hz (beam theory overestimates, span is only 2 chords)
+1st torsion          : 188 Hz (rough: thin-section J, no warping restraint)

@@ -1,0 +1,14 @@
+Independent check with open-source tools: Gmsh 4.12 (quadratic tetrahedra, C3D10)
+and CalculiX 2.21. Same geometry (spline through naca2412.dat), same material,
+root face fixed, 5000 Pa on the upper surface. Mesh: 20 mm max element size,
+5 mm near the trailing edge, 119,500 nodes.
+
+Static
+  max total displacement      1.016 mm
+  spanwise stress, top surface at x/c = 0.3:
+    0.247 m from root   5.085 MPa  (beam theory 5.09)
+    0.493 m from root   2.365 MPa  (beam theory 2.33)
+  max von Mises               9.00 MPa (at the root)
+
+Modal (Hz)
+  42.16  198.98  256.47  301.15  589.52  682.60

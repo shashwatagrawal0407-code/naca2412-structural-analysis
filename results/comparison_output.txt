@@ -1,0 +1,23 @@
+=== Spanwise bending stress on the top surface (x/c = 0.3), 12 mm mesh ===
+  y (m)    ANSYS     beam     diff
+  0.000   11.333    8.930   +2.403 MPa
+  0.010    8.995    8.756   +0.239 MPa
+  0.098    7.026    7.265   -0.239 MPa
+  0.245    5.019    5.089   -0.071 MPa
+  0.500    2.263    2.233   +0.031 MPa
+  0.745    0.615    0.580   +0.035 MPa
+  0.902    0.108    0.086   +0.023 MPa
+mean difference between 0.2 and 0.8 m: 2.4 %
+
+=== ANSYS (12 mm mesh) against beam theory ===
+tip deflection : -1.0163 mm vs -1.0082 mm (+0.8 %)
+mode 1 (flap)  : 42.15 Hz vs 41.28 Hz (+2.1 %)
+mode 3 (flap 2): 256.44 Hz vs 258.73 Hz (-0.9 %)
+
+=== Mesh convergence ===
+  30 mm,   6562 nodes: tip -1.0138 mm, f1 42.201 Hz, stress at 0.5 m 2.259 MPa, at root face 9.81 MPa
+  20 mm,  17653 nodes: tip -1.0155 mm, f1 42.168 Hz, stress at 0.5 m 2.262 MPa, at root face 10.35 MPa
+  15 mm,  36304 nodes: tip -1.0160 mm, f1 42.158 Hz, stress at 0.5 m 2.265 MPa, at root face 10.90 MPa
+  12 mm,  66093 nodes: tip -1.0163 mm, f1 42.152 Hz, stress at 0.5 m 2.263 MPa, at root face 11.33 MPa
+
+saved figures/path_stress_vs_beam.png and figures/mesh_convergence.png

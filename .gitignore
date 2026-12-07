@@ -1,0 +1,20 @@
+# ANSYS working project (large, binary). The project is shared as an archive
+# in ansys/ instead (Workbench: File > Archive, without result files).
+*.wbpj
+*_files/
+.*_files.backup/
+
+# first version of the project, kept on disk but not in the repo
+naca2412_spaceclaim_v3.py
+NACA2412_Complete_Report.docx
+reportNACA2412_Complete_Report.pdf
+Solutions and graphs/
+
+# raw path exports saved during the runs (renamed copies are in results/)
+/normal_stress_path*.txt
+
+__pycache__/
+*.pyc
+~$*
+Thumbs.db
+desktop.ini
